@@ -2,7 +2,6 @@
 
 You will run Gator via the CLI locally, or import the Gator Python package for a more native experience.
 
-You will give Gator
 ```
 gator process --repository shared/some-repo --changeset mychangeset.yml --dry-run --config gator_config.json
 
